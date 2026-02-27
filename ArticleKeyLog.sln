@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11520.95 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArticleKeyLog", "ArticleKeyLog.csproj", "{AFD1F7AF-7974-40CE-9E95-F984D99A572D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Default = Debug|Default
+		Release|Default = Release|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AFD1F7AF-7974-40CE-9E95-F984D99A572D}.Debug|Default.ActiveCfg = Debug|Any CPU
+		{AFD1F7AF-7974-40CE-9E95-F984D99A572D}.Debug|Default.Build.0 = Debug|Any CPU
+		{AFD1F7AF-7974-40CE-9E95-F984D99A572D}.Release|Default.ActiveCfg = Release|Any CPU
+		{AFD1F7AF-7974-40CE-9E95-F984D99A572D}.Release|Default.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DEBC3705-5337-4418-838C-B720614C740E}
+	EndGlobalSection
+EndGlobal
